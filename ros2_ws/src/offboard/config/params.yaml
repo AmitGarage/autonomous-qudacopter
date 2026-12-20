@@ -10,5 +10,5 @@ offboard_control:
     lidar_processed_file_name: /home/amit-singh/Downloads/qudacopter/autonomous-qudacopter/log/map_data.json
     lidar_topic_name: /scan_modified
     lidar_rotation_anticlockwise_direction: true
-    lidar_angle_resolution_in_degree: 0.5
+    lidar_angle_resolution_in_degree: 0.72
     only_takeoff_and_land: false

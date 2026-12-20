@@ -1,5 +1,5 @@
 odometry_transformer:
-    px4_scan_tf_broadcaster:
+    odom_transform:
         base_frame_id: "base_footprint"
         scan_child_frame_id: "laser"
         scan_subscribe_topic: "/scan"

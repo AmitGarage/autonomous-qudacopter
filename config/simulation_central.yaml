@@ -1,5 +1,5 @@
 odometry_transformer:
-    px4_scan_tf_broadcaster:
+    odom_transform:
         base_frame_id: "base_footprint"
         scan_child_frame_id: "x500_lidar_2d_0/link/lidar_2d_v2"
         scan_subscribe_topic: "/scan"
@@ -20,7 +20,7 @@ offboard:
         lidar_processed_file_name: /home/amit-singh/Downloads/qudacopter/autonomous-qudacopter/log/map_data.json
         lidar_topic_name: "/scan_modified"
         lidar_rotation_anticlockwise_direction: True
-        lidar_angle_resolution_in_degree: 0.5
+        lidar_angle_resolution_in_degree: 0.72
         only_takeoff_and_land: False
 traverse_coordinates:
     coordinates_publisher:

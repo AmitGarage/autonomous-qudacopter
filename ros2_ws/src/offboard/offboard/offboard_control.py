@@ -1682,7 +1682,7 @@ class OffboardControl(Node):
                 and (round(pos.x, 2) <= round(self.forward_distance_x, 2) - 0.25
                     or round(pos.x, 2) >= round(self.forward_distance_x, 2) + 0.25)):
 
-            self.intermittent_distance_x = self.adjust_position(pos.x, self.forward_obstacle_target[1], max_step=0.9, gain=0.7)
+            self.intermittent_distance_x = self.adjust_position(pos.x, self.forward_distance_x, max_step=0.9, gain=0.7)
             self.publish_position_setpoint(
                 "position",
                 self.intermittent_distance_x, self.intermittent_distance_y,
@@ -1700,7 +1700,7 @@ class OffboardControl(Node):
             self.x_achieved = True
             # Set yaw towards Y target
             self.actual_angle = (
-                math.pi / 2 if (self.self.forward_distance_y - pos.y) >= 0
+                math.pi / 2 if (self.forward_distance_y - pos.y) >= 0
                 else -math.pi / 2
             )
             self.yaw_angle = self.actual_angle

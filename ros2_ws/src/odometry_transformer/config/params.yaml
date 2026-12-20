@@ -1,4 +1,4 @@
-px4_scan_tf_broadcaster:
+odom_transform:
   ros__parameters:
     base_frame_id: base_footprint
     scan_child_frame_id: x500_lidar_2d_0/link/lidar_2d_v2
